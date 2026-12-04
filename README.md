@@ -25,8 +25,3 @@ Generation requires an account and sufficient credits. One-time credit packs are
 ## Featured on
 
 Featured on [ViralAgent.si](https://viralagent.si/)
-
-
-## Listed on
-
-<a target="_blank" href="https://theapptools.com/ai/uyo"><img src="https://theapptools.com/assets/images/badge.png" alt="The App Tools" height="54" loading="lazy"></a>
