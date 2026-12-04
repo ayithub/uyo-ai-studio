@@ -20,3 +20,8 @@ Uyo is a browser-based AI studio for image generation, photo editing, and video 
 - Pricing: https://uyo.io/pricing
 
 Generation requires an account and sufficient credits. One-time credit packs are listed on the pricing page.
+
+
+## Featured on
+
+Featured on [ViralAgent.si](https://viralagent.si/)
